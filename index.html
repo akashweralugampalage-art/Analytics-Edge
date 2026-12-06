@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analytics Edge: Volume 01, Beyond Certainty</title>
+<meta name="description" content="Analytics Edge is the student magazine of the Students’ Business Analytics Circle, NSBM Green University. Register to contribute to Volume 01.">
+<link rel="icon" href="assets/sbac-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--n:#060d1f;--b:#0f78bc;--sky:#bfe0f5;--g:#2e9d57;--ink:#14213d;--nv:#020e36;--f:Fraunces,Georgia,serif}
+*{box-sizing:border-box;margin:0}
+body{font:400 1.05rem/1.6 'Hanken Grotesk',system-ui,sans-serif;background:var(--n);color:#fff}
+:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+header{position:fixed;z-index:20;top:12px;left:12px;right:12px;max-width:620px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:6px 8px 6px 12px;border-radius:99px;background:rgba(6,13,31,.62);backdrop-filter:blur(10px)}
+.br{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 1.05rem var(--f)}
+.br img{width:36px;height:36px}
+.btn{color:#fff;text-decoration:none;border:1px solid #ffffff99;padding:.4rem 1.1rem;border-radius:99px;font-weight:600;transition:.2s}
+.btn:hover{background:#fff;color:var(--n)}
+#zoom{height:100svh;min-height:560px}
+#hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:radial-gradient(ellipse at 82% -5%,#2a3f78 0,transparent 42%),linear-gradient(#060d1f,#0b1a3a 70%,#02050d)}
+.world{position:absolute;inset:0;will-change:transform}
+#veil{position:absolute;inset:0;background:var(--nv);opacity:0;pointer-events:none}
+.st{position:absolute;border-radius:50%;background:#fff;animation:tw 3s infinite alternate}
+@keyframes tw{to{opacity:.12}}
+#hero h1{position:absolute;top:11vh;width:100%;padding:0 4vw;text-align:center;font:800 clamp(2.8rem,9vw,7rem)/.95 var(--f);letter-spacing:-.03em;text-shadow:0 0 44px #4aa8e8aa}
+#hero .sub{position:absolute;top:calc(11vh + clamp(3rem,9.5vw,7.4rem));width:100%;padding:0 6vw;text-align:center;color:var(--sky);font-size:clamp(.95rem,2.2vw,1.25rem)}
+#isl{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-width:1000px;height:auto;max-height:72vh}
+.cue{position:absolute;left:50%;bottom:3.5vh;transform:translateX(-50%);display:flex;align-items:center;gap:12px;font:600 .95rem 'Hanken Grotesk',system-ui,sans-serif;color:#fff;background:#06122e99;border:1px solid #ffffff55;border-radius:99px;padding:.45rem 1.1rem .45rem .5rem;cursor:pointer;backdrop-filter:blur(8px);transition:background .2s}
+.cue:hover{background:#0f78bc}
+.cue i{position:relative;width:30px;height:30px;border:1.5px solid #fff;border-radius:50%;animation:pu 2s ease-in-out infinite}
+.cue i:before,.cue i:after{content:'';position:absolute;left:50%;top:50%;background:#fff;transform:translate(-50%,-50%)}
+.cue i:before{width:12px;height:1.5px}.cue i:after{width:1.5px;height:12px}
+@keyframes pu{50%{transform:scale(1.18);opacity:.6}}
+.fl{animation:fl 6s ease-in-out infinite}.cl{animation:fl 5s ease-in-out infinite reverse}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.arm{transform-box:fill-box;transform-origin:0 0;animation:wr .45s ease-in-out infinite alternate;animation-delay:var(--d)}
+@keyframes wr{from{transform:rotate(-14deg)}to{transform:rotate(10deg)}}
+.ln{transform-box:fill-box;transform-origin:0 50%;animation:ty 2.6s steps(10) infinite;animation-delay:var(--d)}
+@keyframes ty{0%{transform:scaleX(0)}70%,100%{transform:scaleX(1)}}
+.pp{fill:#f4faff;opacity:0;transform-box:fill-box;transform-origin:center;animation:fy 5s ease-in infinite}
+@keyframes fy{0%{opacity:0;transform:scale(.5)}12%{opacity:1}80%{opacity:.9}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.1) rotate(var(--r))}}
+#story{height:540vh;background:#fca35e}
+.stick{position:sticky;top:0;height:100svh;overflow:hidden}
+#c{width:100%;height:100%;display:block}
+#pn{position:absolute;right:5vw;top:50%;transform:translateY(-50%);width:min(430px,42vw);display:grid}
+#pn article{grid-area:1/1;align-self:center;background:#fffffff0;color:var(--ink);border-radius:22px;padding:1.5rem 1.6rem;box-shadow:0 18px 40px #7a2f0033;opacity:0;transform:translateY(16px);transition:.5s;pointer-events:none}
+#pn article.on{opacity:1;transform:none;pointer-events:auto}
+#pn h2{font:700 1.7rem/1.15 var(--f);margin-bottom:.6rem}
+#pn p+p{margin-top:.6rem}
+.hint{font-size:.85rem;color:#4b5b7a}
+#pn .btn{display:inline-block;margin-top:.9rem;background:var(--b);border-color:var(--b)}
+#dots{position:absolute;left:5vw;top:50%;transform:translateY(-50%);display:grid;gap:10px}
+#dots i{width:10px;height:10px;border-radius:50%;background:#fff6;transition:.3s}
+#dots i.on{background:#fff;transform:scale(1.5)}
+#join{position:relative;z-index:2;margin-top:-8vh;border-radius:44px 44px 0 0;box-shadow:0 -24px 60px #0004;min-height:100svh;display:grid;place-items:center;padding:96px 4vw;background:linear-gradient(115deg,#b9d8a0,#f4b5b0 55%,#fbe9b0)}
+.card{position:relative;width:min(1100px,100%);display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;padding:clamp(1.5rem,5vw,4rem);background:linear-gradient(160deg,#323234,#222224);border-radius:6px;box-shadow:0 30px 60px #0005;overflow:hidden}
+.card:after{content:'';position:absolute;inset:auto 0 0;height:7px;background:linear-gradient(90deg,#b9d8a0,#f4b5b0,#fbe9b0)}
+.card h2{font:800 clamp(2rem,5vw,3.5rem)/1.05 var(--f);background:linear-gradient(90deg,#d6dc8a,#f3b49c 55%,#f0a0b4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tabs{display:flex;flex-wrap:wrap;gap:12px;margin:1.6rem 0 1.2rem}
+.tab{font:600 1rem 'Hanken Grotesk',system-ui,sans-serif;color:#f1e6d8;background:none;border:1px solid #e9d8c4;padding:.7rem 1.4rem;cursor:pointer;transition:.2s}
+.tab:hover{background:#ffffff14}
+.tab[aria-pressed=true]{background:linear-gradient(90deg,#d6dc8a,#f3b49c);color:#222;border-color:transparent}
+#hint{color:#cfc6bb}
+.dt h3{font:700 1.45rem var(--f);color:#f3dfc6;margin-bottom:.4rem}
+.dt p{color:#e2dbd2;max-width:56ch}
+.dt{animation:in .4s}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.reg{display:inline-block;margin-top:1.3rem;padding:.8rem 2rem;background:linear-gradient(90deg,#d6dc8a,#f3b49c);color:#222;font-weight:600;text-decoration:none;transition:.2s}
+.reg:hover{transform:translateY(-2px);box-shadow:0 8px 20px #0006}
+.orb{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.orb img{width:42%;z-index:1;filter:drop-shadow(0 0 24px #4aa8e8aa)}
+.r{position:absolute;border:1.5px solid #e9b8a099;border-radius:50%;animation:sp 16s linear infinite}
+.r:after{content:'';position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:var(--dc,#d6dc8a)}
+.r:nth-child(1){inset:8%}.r:nth-child(2){inset:22% 0;--dc:#f3b49c;animation-duration:22s;animation-direction:reverse}.r:nth-child(3){inset:0 22%;--dc:#f0a0b4;animation-duration:28s}
+@keyframes sp{to{transform:rotate(360deg)}}
+footer{padding:2rem 4vw;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:center;text-align:center;color:#b6c4de;font-size:.92rem}
+footer img{width:44px}footer a{color:var(--sky)}
+@media(max-width:760px){
+#pn{left:4vw;right:4vw;top:auto;bottom:4vh;transform:none;width:auto}
+#pn article{padding:1.1rem 1.2rem}#pn h2{font-size:1.35rem}#pn p{font-size:.95rem;line-height:1.5}
+#dots{left:auto;right:4vw;top:4vh;transform:none;grid-auto-flow:column}
+.card{grid-template-columns:1fr}.orb{max-width:260px;margin:auto;order:-1}
+}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+#portal{position:fixed;inset:0;z-index:50;background:var(--nv);opacity:0;pointer-events:none;--r:0%;-webkit-mask:radial-gradient(circle at 50% 50%,transparent var(--r),#000 calc(var(--r) + 2%));mask:radial-gradient(circle at 50% 50%,transparent var(--r),#000 calc(var(--r) + 2%))}
+#plogo{position:fixed;left:50%;top:50%;width:180px;height:180px;margin:-90px 0 0 -90px;z-index:51;opacity:0;pointer-events:none;display:none;will-change:transform}
+.moon{position:absolute;top:9vh;right:9vw;width:clamp(56px,8vw,96px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffbe8,#e9e2c0 60%,#cfc79c);box-shadow:0 0 60px 14px #fff3c455;animation:fl 9s ease-in-out infinite}
+.aur{position:absolute;left:-10%;width:120%;height:34vh;top:6vh;background:linear-gradient(90deg,transparent,#2e9d5755,#0f78bc66,#7a5ef055,transparent);filter:blur(36px);opacity:.7;animation:sw 12s ease-in-out infinite alternate}
+@keyframes sw{from{transform:translateX(-6%) skewY(-4deg)}to{transform:translateX(6%) skewY(5deg) scaleY(1.3)}}
+.ff{position:absolute;width:5px;height:5px;border-radius:50%;background:#ffe9a0;box-shadow:0 0 10px 3px #ffe27a99;animation:ffl linear infinite}
+@keyframes ffl{0%,100%{opacity:0;transform:translate(0,0)}20%,80%{opacity:1}50%{transform:translate(var(--x),var(--y))}}
+.gl{position:absolute;bottom:-5%;font-family:var(--f);font-weight:700;color:#bfe0f5;opacity:0;animation:gl linear infinite}
+@keyframes gl{0%{opacity:0;transform:translateY(0) rotate(0)}15%{opacity:.28}85%{opacity:.18}100%{opacity:0;transform:translateY(-95vh) rotate(25deg)}}
+.sh{position:absolute;top:var(--t);left:var(--l);width:120px;height:2px;background:linear-gradient(90deg,#fff,transparent);opacity:0;animation:sho 7s linear infinite;animation-delay:var(--w)}
+@keyframes sho{0%{opacity:0;transform:translate(0,0) rotate(25deg)}3%{opacity:1}12%,100%{opacity:0;transform:translate(260px,120px) rotate(25deg)}}
+.wd{display:inline-block;white-space:nowrap}
+.lt{display:inline-block;animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(.6em) rotate(4deg)}}
+.hd{transform-box:fill-box;transform-origin:50% 100%;animation:bob 1.1s ease-in-out infinite alternate;animation-delay:var(--d)}
+@keyframes bob{to{transform:translateY(-1.5px) rotate(3deg)}}
+.bu{opacity:0;transform-box:fill-box;transform-origin:center;animation:bl 7s infinite;animation-delay:calc(var(--d)*3)}
+@keyframes bl{0%,6%{opacity:0;transform:scale(.4)}10%,22%{opacity:1;transform:scale(1)}28%,100%{opacity:0}}
+.bar{transform-box:fill-box;transform-origin:50% 100%;animation:gr 2.4s ease-in-out infinite alternate;animation-delay:var(--d)}
+@keyframes gr{from{transform:scaleY(.3)}}
+.pxa{transition:transform .5s ease-out}
+.cglow{animation:cg 4s ease-in-out infinite alternate}@keyframes cg{to{opacity:.65}}
+</style>
+</head>
+<body>
+<header><a class="br" href="#zoom"><img src="assets/sbac-logo.png" alt="SBAC logo">Analytics Edge</a><a class="btn" href="#join">Register</a></header>
+
+<section id="zoom" aria-label="Analytics Edge">
+<div id="hero">
+<div class="world">
+<div class="aur"></div><div class="moon"></div><i class="sh" style="--t:12%;--l:20%;--w:2s"></i><i class="sh" style="--t:8%;--l:55%;--w:5s"></i><i class="sh" style="--t:22%;--l:70%;--w:8.5s"></i>
+<h1>Analytics Edge</h1>
+<p class="sub">Volume 01: Beyond Certainty. A student magazine where data meets judgment.</p>
+<svg id="isl" viewBox="0 0 1000 700" role="img" aria-label="Students writing articles on a floating island while pages drift up into the SBAC logo cloud">
+<defs>
+<linearGradient id="rk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a5236"/><stop offset="1" stop-color="#2a1a12"/></linearGradient>
+<filter id="bl"><feGaussianBlur stdDeviation="28"/></filter>
+<g id="w">
+<rect x="-30" y="-24" width="4" height="24" fill="#5b3a22"/><rect x="26" y="-24" width="4" height="24" fill="#5b3a22"/>
+<rect x="-12" y="-62" width="26" height="40" rx="11" style="fill:var(--c)"/>
+<g class="hd"><circle cy="-76" r="11" style="fill:var(--s)"/><path d="M-11-77a11 11 0 0 1 22 0z" style="fill:var(--h)"/></g><circle class="bu" cx="-24" cy="-104" r="6" fill="#ffe27a"/>
+<rect x="-34" y="-30" width="68" height="6" rx="2" fill="#8a5a33"/>
+<rect x="4" y="-46" width="26" height="16" rx="2" fill="#eef7ff"/>
+<rect class="ln" x="8" y="-42" width="18" height="2" fill="#0f78bc"/><rect class="ln" x="8" y="-38" width="14" height="2" fill="#0f78bc" style="animation-delay:calc(var(--d) + .5s)"/><rect class="ln" x="8" y="-34" width="16" height="2" fill="#0f78bc" style="animation-delay:calc(var(--d) + 1s)"/>
+<path class="arm" d="M4-56L22-40" fill="none" stroke-width="7" stroke-linecap="round" style="stroke:var(--s)"/>
+</g>
+<g id="mi"><path d="M-75 0L-45 50 0 75 45 50 75 0z" fill="url(#rk)"/><ellipse rx="75" ry="14" fill="#7fb34a"/><rect class="bar" x="-40" y="-38" width="14" height="38" fill="#0f78bc" style="--d:0s"/><rect class="bar" x="-18" y="-62" width="14" height="62" fill="#2e9d57" style="--d:.5s"/><rect class="bar" x="4" y="-34" width="14" height="34" fill="#f2a65a" style="--d:1s"/><rect class="bar" x="26" y="-78" width="14" height="78" fill="#bfe0f5" style="--d:1.5s"/></g>
+</defs>
+<g class="pxa" style="transform:translate(calc(var(--mx,0)*-18px),calc(var(--my,0)*-10px))"><g class="fl" style="animation-delay:-2s"><use href="#mi" transform="translate(115 330)"/></g><g class="fl" style="animation-delay:-4s"><use href="#mi" transform="translate(880 270) scale(.85)"/></g></g>
+<g class="pxa" style="transform:translate(calc(var(--mx,0)*14px),calc(var(--my,0)*8px))"><g class="cl">
+<circle class="cglow" cx="500" cy="290" r="150" fill="#4aa8e8" opacity=".3" filter="url(#bl)"/>
+<g fill="#d3e9f7"><circle cx="395" cy="305" r="58"/><circle cx="450" cy="255" r="68"/><circle cx="525" cy="245" r="72"/><circle cx="590" cy="290" r="62"/><circle cx="500" cy="310" r="82"/><circle cx="440" cy="335" r="52"/><circle cx="565" cy="338" r="50"/></g>
+<image href="assets/sbac-logo.png" x="415" y="205" width="170" height="170"/>
+</g></g>
+<g class="pxa" style="transform:translate(calc(var(--mx,0)*-8px),calc(var(--my,0)*-5px))"><g class="fl">
+<path d="M150 470 L235 575 L335 630 L500 700 L655 630 L765 572 L850 470Z" fill="url(#rk)"/>
+<ellipse cx="500" cy="470" rx="350" ry="40" fill="#7fb34a"/>
+<ellipse cx="500" cy="462" rx="330" ry="32" fill="#93c75c"/>
+<path d="M200 462l18-60 18 60zM780 464l14-48 14 48z" fill="#2d7a4a"/>
+<g id="wr"></g>
+</g></g>
+</svg>
+</div>
+<div id="veil"></div>
+<button class="cue" id="zin" type="button"><i></i>Zoom in</button>
+</div>
+</section>
+
+<section id="story" aria-label="The story of Analytics Edge">
+<div class="stick">
+<canvas id="c" aria-hidden="true"></canvas>
+<div id="dots"><i></i><i></i><i></i><i></i></div>
+<div id="pn">
+<article><h2>Meet Analytics Edge</h2><p>Analytics Edge is the first magazine from the Students’ Business Analytics Circle at NSBM Green University. Students write it, students edit it, and every piece starts from one idea: data never speaks for itself.</p><p class="hint">Scroll or press the arrow keys to walk.</p></article>
+<article><h2>Beyond Certainty</h2><p>Volume 01 asks what data can tell us, what it leaves out, and how to decide when the answer isn’t clear. Every dataset has limits and every model has assumptions. Question both, then say what you think.</p></article>
+<article><h2>Pick your format</h2><p>Write a feature article of 1,000 to 1,500 words, build a data story of 500 to 800 words around a visualization, or explain how analytics powers everyday life in 500 to 800 words. Each student submits one piece.</p></article>
+<article><h2>Get featured</h2><p>An academic panel scores every entry. The top three are recognised in the magazine, and 12 to 15 contributions are published in the digital edition, with a limited print run at the end of 2026.</p><a class="btn" href="#join">Register now</a></article>
+</div>
+</div>
+</section>
+
+<section id="join">
+<div class="card">
+<div>
+<h2>Are you a student or a lecturer?</h2>
+<div class="tabs">
+<button class="tab" data-t="stu" aria-pressed="false">I’m a student</button>
+<button class="tab" data-t="lec" aria-pressed="false">I’m a lecturer</button>
+</div>
+<p id="hint">Pick one to see what’s in it for you.</p>
+<div class="dt" id="stu" hidden>
+<h3>Get your analysis into print</h3>
+<p>Write about what data can’t tell us and see it published in Volume 01. You choose the format, an academic panel scores every entry, and the top three are recognised. You’ll sharpen your research and writing and finish with a portfolio piece that carries your name. Open to Faculty of Business students, one submission each.</p>
+<a class="reg" href="https://docs.google.com/forms/d/e/1FAIpQLSeFcS2hJ6j7upnZTRV-7tfNRJVdS6UTbRn_DqpotymSN2PgDA/viewform?usp=header" target="_blank" rel="noopener">Register now</a>
+</div>
+<div class="dt" id="lec" hidden>
+<h3>Help shape the first volume</h3>
+<p>Lecturers give Analytics Edge its academic backbone. Support the evaluation of submissions, guide students as they research and write, and help the magazine reach a professional standard. You’ll be acknowledged in the opening pages of Volume 01.</p>
+<a class="reg" href="https://docs.google.com/forms/d/e/1FAIpQLSduDr6nBloDFBBdU6ERyWxghr29z3jg0vnjUsmQ0CxgZQj38w/viewform?usp=header" target="_blank" rel="noopener">Register now</a>
+</div>
+</div>
+<div class="orb" aria-hidden="true"><i class="r"></i><i class="r"></i><i class="r"></i><img src="assets/sbac-logo.png" alt=""></div>
+</div>
+</section>
+
+<footer><img src="assets/sbac-logo.png" alt=""><span>Students’ Business Analytics Circle, NSBM Green University</span><a href="mailto:sbacnsbm@gmail.com">sbacnsbm@gmail.com</a></footer>
+
+<div id="portal"></div><img id="plogo" src="assets/sbac-logo.png" alt="" aria-hidden="true">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+// stars
+const hero=$('.world');
+for(let i=0;i<90;i++){const s=document.createElement('span'),z=Math.random()*2+1;s.className='st';s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*65}%;width:${z}px;height:${z}px;animation-delay:${Math.random()*3}s`;hero.prepend(s)}
+// writers and drifting pages
+const C=[[290,478,.9,'#0f78bc','#f2c9a0','#2b1b12'],[740,478,.9,'#8f7cf0','#f1c27d','#caa24a'],[520,484,1,'#f2a65a','#8d5524','#111'],[400,492,1,'#2e9d57','#c68642','#3a2412'],[640,494,1,'#e86a92','#e0ac69','#5b3a22']];
+let w='',p='';
+C.forEach(([x,y,s,c,k,h],i)=>{
+w+=`<g transform="translate(${x} ${y}) scale(${s})" style="--c:${c};--s:${k};--h:${h};--d:${i*.4}s"><use href="#w"/></g>`;
+for(let j=0;j<3;j++)p+=`<rect class="pp" x="${x+8}" y="${y-62}" width="16" height="21" rx="2" style="--dx:${(500-x)*.8}px;--dy:-${95+j*25}px;--r:${(i%2?-1:1)*(25+j*30)}deg;animation-delay:${i*.9+j*1.6}s"/>`});
+$('#wr').innerHTML=w+p;
+// registration chooser
+const tabs=$$('.tab'),dts=$$('.dt');
+tabs.forEach(t=>t.onclick=()=>{tabs.forEach(b=>b.setAttribute('aria-pressed',b===t));dts.forEach(d=>d.hidden=d.id!==t.dataset.t);$('#hint').hidden=true});
+// life in the sky
+const mk=(c,css,t,pre)=>{const s=document.createElement('span');s.className=c;s.style.cssText=css;if(t)s.textContent=t;pre?hero.prepend(s):hero.append(s)};
+for(let i=0;i<28;i++)mk('ff',`left:${Math.random()*100}%;top:${35+Math.random()*50}%;--x:${(Math.random()-.5)*120}px;--y:${-40-Math.random()*90}px;animation-duration:${6+Math.random()*7}s;animation-delay:-${Math.random()*9}s`);
+['%','Σ','+','↑','π','Δ','σ','01','$','∞'].forEach((g,i)=>{for(let j=0;j<2;j++)mk('gl',`left:${Math.random()*96}%;font-size:${1+Math.random()*1.4}rem;animation-duration:${14+Math.random()*12}s;animation-delay:-${Math.random()*20}s`,g,1)});
+const h1=$('#hero h1'),t1=h1.textContent;h1.setAttribute('aria-label',t1);let li=0;
+h1.innerHTML=t1.split(' ').map(w=>'<span class="wd" aria-hidden="true">'+[...w].map(c=>`<span class="lt" style="animation-delay:${.15+li++*.05}s">${c}</span>`).join('')+'</span>').join(' ');
+addEventListener('pointermove',e=>{if(state!=='hero')return;const H=$('#hero');H.style.setProperty('--mx',(e.clientX/innerWidth-.5)*2);H.style.setProperty('--my',(e.clientY/innerHeight-.5)*2)});
+// zoom and story controller
+const st=$('#story'),pn=$$('#pn article'),dots=$$('#dots i'),wd=$('.world'),isl=$('#isl'),vl=$('#veil'),cue=$('#zin'),ttl=$$('#hero h1,#hero .sub'),pt=$('#portal'),pl=$('#plogo'),de=document.documentElement;
+let ox=0,oy=0,dx=0,dy=0,smax=8,Zc=0,state='hero',busy=false,P=0,idx=-1,ly=0;
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sm=v=>(v=cl(v))*v*(3-2*v);
+const geo=()=>{const pv=wd.style.transform;wd.style.transform='none';const a=isl.getBoundingClientRect(),H=$('#hero').getBoundingClientRect(),k=Math.min(a.width/1000,a.height/700);
+ox=a.left-H.left+a.width/2;oy=a.top-H.top+a.height/2+(290-350)*k;dx=H.width/2-ox;dy=H.height/2-oy;smax=1.25*Math.hypot(H.width,H.height)/(170*k);wd.style.transform=pv};
+const zoomFrame=zp=>{Zc=zp;const e=sm(zp/.85);wd.style.transformOrigin=ox+'px '+oy+'px';wd.style.transform=`translate(${dx*e}px,${dy*e}px) scale(${Math.exp(Math.log(smax)*e)})`;
+vl.style.opacity=sm((zp-.6)/.3);ttl.forEach(t=>t.style.opacity=1-cl(zp/.22));cue.style.opacity=1-cl(zp/.12);cue.style.pointerEvents=zp>.1?'none':'auto'};
+const run=(ms,fn)=>new Promise(res=>{const t0=performance.now(),step=t=>{const k=cl((t-t0)/ms);fn(k);k<1?requestAnimationFrame(step):res()};requestAnimationFrame(step)});
+const lock=v=>{de.style.overflow=v?'hidden':''};
+const iris=k=>pt.style.setProperty('--r',sm(k)*110+'%');
+const prog=()=>{const r=st.getBoundingClientRect();return cl(-r.top/(r.height-innerHeight))};
+const dive=async()=>{if(busy||state!=='hero')return;busy=true;
+await run(2600,zoomFrame);
+pt.style.opacity=1;iris(0);scrollTo({top:st.offsetTop,behavior:'instant'});upd();
+await run(1500,iris);pt.style.opacity=0;state='story';lock(false);busy=false};
+const surface=async()=>{if(busy||state!=='story')return;busy=true;lock(true);pt.style.opacity=1;
+await run(1000,k=>iris(1-k));
+scrollTo({top:0,behavior:'instant'});zoomFrame(1);pt.style.opacity=0;state='hero';
+await run(2000,k=>zoomFrame(1-k));busy=false};
+const toJoin=async()=>{if(busy)return;busy=true;lock(true);iris(0);pl.style.display='block';const S=1.25*Math.hypot(innerWidth,innerHeight)/180;
+await run(1900,k=>{pl.style.opacity=sm(k/.2);pl.style.transform=`scale(${.5*Math.exp(Math.log(S/.5)*sm(k))})`;pt.style.opacity=sm((k-.1)/.6)});
+scrollTo({top:$('#join').offsetTop,behavior:'instant'});pl.style.display='none';pt.style.opacity=1;
+await run(1500,iris);pt.style.opacity=0;lock(false);busy=false};
+const upd=()=>{P=prog();const k=Math.min(3,Math.floor(P*4));if(k!==idx){idx=k;pn.forEach((a,i)=>a.classList.toggle('on',i===k));dots.forEach((d,i)=>d.classList.toggle('on',i===k))}
+if(state==='story'&&!busy&&scrollY>ly&&P>=.995&&st.getBoundingClientRect().bottom>innerHeight*.15)toJoin();ly=scrollY};
+const inStory=()=>state==='story'&&!busy&&st.getBoundingClientRect().bottom>innerHeight*.5;
+const atTop=()=>scrollY<=st.offsetTop+1;
+// input: wheel, touch, keys, buttons
+addEventListener('scroll',upd,{passive:true});
+addEventListener('wheel',e=>{if(busy){e.preventDefault();return}
+if(state==='hero'){if(e.deltaY>6){e.preventDefault();dive()}}else if(state==='story'&&e.deltaY<-6&&atTop()){e.preventDefault();surface()}},{passive:false});
+let ty0=0;addEventListener('touchstart',e=>ty0=e.touches[0].clientY,{passive:true});
+addEventListener('touchmove',e=>{const d=ty0-e.touches[0].clientY;if(busy)return;if(state==='hero'&&d>30)dive();else if(state==='story'&&d<-30&&atTop())surface()},{passive:true});
+const FW=['ArrowDown','ArrowRight','s','d','S','D'],BW=['ArrowUp','ArrowLeft','w','a','W','A'],NAV=[...FW,'PageDown',' ','End'];
+let kd=0,vel=0,lt=performance.now();
+addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey)return;const k=e.key,onBtn=e.target.closest&&e.target.closest('button,a');
+if(busy){if(NAV.includes(k)||BW.includes(k)||k==='PageUp')e.preventDefault();return}
+if(state==='hero'){if(NAV.includes(k)&&!(onBtn&&k===' ')){e.preventDefault();dive()}return}
+if(!inStory())return;
+if(FW.includes(k)){e.preventDefault();kd=1}else if(BW.includes(k)){e.preventDefault();kd=-1}});
+addEventListener('keyup',e=>{if(FW.includes(e.key)||BW.includes(e.key))kd=0});
+const tick=t=>{const dt=Math.min(.05,(t-lt)/1000);lt=t;vel+=(kd*1100-vel)*(1-Math.exp(-dt*9));
+if(Math.abs(vel)>3&&inStory()){if(vel<0&&atTop()){vel=0;kd=0;surface()}else scrollBy(0,vel*dt)}requestAnimationFrame(tick)};
+requestAnimationFrame(tick);
+cue.onclick=dive;
+$$('a[href^="#"]').forEach(a=>a.onclick=e=>{e.preventDefault();if(busy)return;const t=a.getAttribute('href');
+if(t==='#join'){if(inStory())toJoin();else{state='story';lock(false);scrollTo({top:$('#join').offsetTop,behavior:'smooth'})}}
+else if(t==='#zoom'&&state!=='hero'){state='hero';lock(true);scrollTo({top:0,behavior:'instant'});zoomFrame(0)}});
+addEventListener('resize',()=>{geo();zoomFrame(Zc)});geo();zoomFrame(0);
+document.fonts&&document.fonts.ready.then(()=>{geo();zoomFrame(Zc)});
+history.scrollRestoration='manual';scrollTo(0,0);lock(true);upd();
+// 3D world
+try{
+const R=new THREE.WebGLRenderer({canvas:$('#c'),antialias:true});
+R.shadowMap.enabled=true;
+const SKY=0xfca35e,S=new THREE.Scene(),cam=new THREE.PerspectiveCamera(32,1,.1,120);
+S.background=new THREE.Color(SKY);S.fog=new THREE.Fog(SKY,28,66);
+S.add(new THREE.HemisphereLight(0xfff1e0,0xf08a4b,.95));
+const sun=new THREE.DirectionalLight(0xffffff,.8);sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);
+const sc=sun.shadow.camera;sc.left=sc.bottom=-16;sc.right=sc.top=16;sc.far=70;S.add(sun,sun.target);
+const M=c=>new THREE.MeshStandardMaterial({color:c,flatShading:true,roughness:1});
+const mesh=(g,c,x,y,z,parent)=>{const m=new THREE.Mesh(g,M(c));m.position.set(x,y,z);m.castShadow=m.receiveShadow=true;parent.add(m);return m};
+const BX=(w,h,d)=>new THREE.BoxGeometry(w,h,d);
+let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+// path
+const pts=[];for(let i=0;i<9;i++)pts.push(new THREE.Vector3(-6+i*6.4,0,3.5*Math.sin(i*.9)));
+const curve=new THREE.CatmullRomCurve3(pts),L=curve.getLength(),samp=curve.getPoints(90);
+const ground=new THREE.Mesh(new THREE.PlaneGeometry(300,220),M(0xfdae6b));ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;S.add(ground);
+// ground lettering
+const tc=document.createElement('canvas');tc.width=1024;tc.height=256;
+const tex=new THREE.CanvasTexture(tc);
+const draw=()=>{const g=tc.getContext('2d');g.clearRect(0,0,1024,256);g.fillStyle='rgba(255,255,255,.9)';g.font='800 92px Fraunces,Georgia,serif';g.textAlign='center';g.fillText('Where data',512,100);g.fillText('meets judgment',512,205);tex.needsUpdate=true};
+draw();document.fonts&&document.fonts.ready.then(draw);
+const tp=new THREE.Mesh(new THREE.PlaneGeometry(12,3),new THREE.MeshBasicMaterial({map:tex,transparent:true}));
+tp.rotation.order='YXZ';tp.rotation.set(-Math.PI/2,Math.PI/4,0);tp.position.set(-2.8,.03,3.4);S.add(tp);
+// landmarks
+const far=new THREE.Vector3(-.707,0,-.707),LM=[];
+const mk=f=>{const g=new THREE.Group();f(g);return g};
+const defs=[
+g=>{mesh(BX(2.4,.5,1.6),0x0f78bc,0,.25,0,g);mesh(BX(2,.45,1.4),0xffffff,.1,.72,.1,g).rotation.y=.2;mesh(BX(1.6,.4,1.1),0x2e9d57,-.1,1.15,0,g).rotation.y=-.25},
+g=>{const t=mesh(new THREE.TorusGeometry(.85,.26,6,14,Math.PI*1.5),0xffffff,0,3.2,0,g);t.rotation.z=-Math.PI/2;mesh(new THREE.CylinderGeometry(.26,.26,.6,6),0xffffff,0,2.0,0,g);mesh(new THREE.SphereGeometry(.3,8,6),0x0f78bc,0,1.1,0,g)},
+g=>{[[-2.3,1.2,0x0f78bc],[0,1.7,0x2e9d57],[2.3,1,0xf2a65a]].forEach(([x,h,c])=>{mesh(BX(1.6,h,1.2),c,x,h/2,0,g);mesh(BX(1.2,.06,.9),0xffffff,x,h+.03,0,g)})},
+g=>{[[-1.7,1.4,0xcfd8e3],[0,2,0xf5c542],[1.7,1,0xcd7f32]].forEach(([x,h,c])=>{mesh(BX(1.5,h,1.5),0xffffff,x,h/2,0,g);mesh(new THREE.CylinderGeometry(.5,.5,.14,12),c,x,h+.08,0,g)})}
+];
+defs.forEach((f,i)=>{const g=mk(f);g.position.copy(curve.getPoint(.125+.25*i)).addScaledVector(far,5);g.rotation.y=Math.PI/4;g.scale.setScalar(.001);S.add(g);LM.push(g)});
+// trees and rocks
+const clear=(x,z)=>!samp.some(q=>(q.x-x)**2+(q.z-z)**2<22)&&!LM.some(g=>(g.position.x-x)**2+(g.position.z-z)**2<25);
+const crown=new THREE.CylinderGeometry(.5,1,3,5),trunk=new THREE.CylinderGeometry(.18,.22,.9,5),rock=new THREE.DodecahedronGeometry(.7);
+for(let i=0;i<150;i++){const x=-26+rnd()*90,z=-24+rnd()*46;if(!clear(x,z))continue;
+if(rnd()<.7){const k=.8+rnd()*.7;mesh(trunk,0xe0a070,x,.45*k,z,S).scale.setScalar(k);mesh(crown,0xdfe84d,x,(.9+1.5)*k,z,S).scale.set(k,k*(.9+rnd()*.5),k)}
+else{const k=.6+rnd()*1.1,r=mesh(rock,0xffffff,x,.3*k,z,S);r.scale.set(k,k*.7,k);r.rotation.y=rnd()*6}}
+// avatar
+const av=new THREE.Group(),body=new THREE.Group();av.add(body);
+const limb=(w,h,d,c,x,y,z,len)=>{const p=new THREE.Group();p.position.set(x,y,z);mesh(BX(w,h,d),c,0,-len/2,0,p);body.add(p);return p};
+mesh(BX(.8,1,.5),0x0f78bc,0,1.4,0,body);
+mesh(BX(.62,.7,.26),0x2e9d57,0,1.4,-.36,body);
+mesh(new THREE.SphereGeometry(.4,10,8),0xf2c9a0,0,2.3,0,body);
+const hair=mesh(new THREE.SphereGeometry(.43,10,6,0,Math.PI*2,0,Math.PI/2),0x2b1b12,0,2.3,-.03,body);hair.rotation.x=-.25;
+mesh(new THREE.CylinderGeometry(.04,.04,.45,5),0xf5c542,.4,2.3,.05,body).rotation.z=.3;
+const lL=limb(.3,.9,.32,0x14213d,-.2,.95,0,.9),lR=limb(.3,.9,.32,0x14213d,.2,.95,0,.9);
+const aL=limb(.22,.85,.24,0x0f78bc,-.55,1.8,0,.85),aR=limb(.22,.85,.24,0x0f78bc,.55,1.8,0,.85);
+mesh(BX(.5,.06,.4),0xffffff,0,-.9,.2,aL);
+av.traverse(o=>o.isMesh&&(o.castShadow=true));S.add(av);
+// loop
+let narrow=false,vis=false,tcur=P,ph=0,amp=0,first=true,last=performance.now();
+const cx=new THREE.Vector3(),tgt=new THREE.Vector3(),off=new THREE.Vector3(14,15,14),rt=new THREE.Vector3(.707,0,-.707),bk=new THREE.Vector3(.707,0,.707);
+const rs=()=>{const w=innerWidth,h=innerHeight;narrow=w<760||w/h<.9;R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(w,h,false);cam.aspect=w/h;cam.fov=narrow?44:32;cam.updateProjectionMatrix()};
+addEventListener('resize',rs);rs();
+new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(st);
+const frame=()=>{requestAnimationFrame(frame);if(!vis)return;const now=performance.now(),dt=Math.min(.05,(now-last)/1000||.016);last=now;
+const nt=tcur+(P-tcur)*(1-Math.exp(-dt*5)),mv=Math.abs(nt-tcur)*L;tcur=nt;ph+=mv*2.2;amp+=(Math.min(1,mv/dt*.2)-amp)*(1-Math.exp(-dt*10));
+const pos=curve.getPoint(tcur),dir=curve.getTangent(tcur);
+av.position.copy(pos);
+let d=Math.atan2(dir.x,dir.z)-av.rotation.y;d=Math.atan2(Math.sin(d),Math.cos(d));av.rotation.y+=d*(1-Math.exp(-dt*9));
+const sw=Math.sin(ph)*.8*amp;lL.rotation.x=sw;lR.rotation.x=-sw;aR.rotation.x=sw;aL.rotation.x=-.7-sw*.2;body.position.y=Math.abs(Math.sin(ph))*.1*amp;
+LM.forEach(g=>{const t=g.position.distanceTo(pos)<11?1:.001;g.scale.setScalar(g.scale.x+(t-g.scale.x)*.12)});
+tgt.copy(pos).addScaledVector(narrow?bk:rt,narrow?4.5:4.5);
+first?cx.copy(tgt):cx.lerp(tgt,1-Math.exp(-dt*7));first=false;
+cam.position.copy(cx).add(off);cam.lookAt(cx);
+sun.position.copy(pos).add(new THREE.Vector3(8,14,6));sun.target.position.copy(pos);
+R.render(S,cam)};
+frame();
+}catch(e){console.warn('3D scene unavailable',e)}
+})();
+</script>
+</body>
+</html>
